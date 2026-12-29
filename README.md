@@ -1,9 +1,10 @@
 # Zhufeng Xu — academic homepage
 
-Static personal academic website for https://rabberk.github.io/.
+Static personal academic website for https://rabberk.github.io/zhufeng-xu/.
 
 ## Edit
-- `index.html`: biography, research papers, internships, education and links.
+- `index.html`: redirect to the named homepage.
+- `zhufeng-xu/index.html`: biography, research papers, internships, education and links.
 - `styles.css`: responsive appearance.
 - `assets/`: portrait and research figures.
 
@@ -14,6 +15,7 @@ GitHub Pages: deploy `main`, `/ (root)`.
 ## Content sources
 User-provided portrait and latest education/internship corrections take precedence over the older local CV. The site intentionally does not publish that CV or its phone number/street address.
 
+- CHIME: https://arxiv.org/abs/2612.36132, thumbnail from Figure 1.
 - CameraSquad: https://rabberk.github.io/CameraSquad/ and https://doi.org/10.1145/3799902.3811048
 - IM-Animation: https://arxiv.org/abs/2602.07498.
 - GLIMPSE: https://arxiv.org/abs/2610.13706 ; under review per the author.
