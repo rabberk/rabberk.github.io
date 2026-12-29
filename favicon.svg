@@ -1,1 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#245eac"/><text x="32" y="44" text-anchor="middle" font-family="Arial,sans-serif" font-size="35" font-weight="700" fill="white">Z</text></svg>
+<svg xmlns="http://www.w3.org/2000/svg" color="#185eae" viewBox="0 0 30 26" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+  <rect x="1" y="8" width="20" height="16" rx="3" opacity=".4"/>
+  <rect x="5" y="5" width="20" height="16" rx="3" opacity=".7"/>
+  <rect x="9" y="2" width="20" height="16" rx="3" fill="white"/>
+  <circle cx="19" cy="10" r="4"/>
+</svg>

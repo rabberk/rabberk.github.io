@@ -7,6 +7,7 @@ Static personal academic website for https://rabberk.github.io/.
 - `index.html`: biography, research papers, internships, education and links.
 - `styles.css`: responsive appearance.
 - `assets/`: portrait and research figures.
+- `assets/logos/ucas.png`: round emblem from the [official UCAS identity package](https://onestop.ucas.ac.cn/home/info/6b9e95dc-5785-4eee-b25f-1f884698cfc3), displayed next to ICT.
 
 No build process, package install, tracking or external fonts. Preview with `python3 -m http.server 8765 --bind 127.0.0.1`.
 
