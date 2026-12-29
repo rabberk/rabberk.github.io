@@ -1,10 +1,10 @@
 # Zhufeng Xu — academic homepage
 
-Static personal academic website for https://rabberk.github.io/zhufeng-xu/.
+Static personal academic website for https://rabberk.github.io/.
 
 ## Edit
-- `index.html`: redirect to the named homepage.
-- `zhufeng-xu/index.html`: biography, research papers, internships, education and links.
+- `zhufeng-xu/index.html`: redirect to the homepage.
+- `index.html`: biography, research papers, internships, education and links.
 - `styles.css`: responsive appearance.
 - `assets/`: portrait and research figures.
 
